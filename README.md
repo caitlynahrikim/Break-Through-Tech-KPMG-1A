@@ -257,7 +257,7 @@ The license does not cover third-party materials:
  
 ---
  
-## 🙏 **Acknowledgements**
+## ☺️ **Acknowledgements**
  
 Thank you to our challenge advisor, Christopher Jambor, and studio coach, Alexandra Ladyzhensky, throughout this project! We are truly grateful to have been given this opportunity!
  
