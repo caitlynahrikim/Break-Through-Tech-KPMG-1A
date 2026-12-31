@@ -82,9 +82,7 @@ This is a prototype. It uses only public research, and its answers should be rev
 New AI research comes out faster than most teams can read it, and papers are often written for other researchers. This makes it hard for business teams to know which findings matter to them. Our tool is meant to shorten the first step of finding and understanding a paper, while keeping the sources visible so people can decide what to trust.
  
 ![Screenshot of the web app showing a business brief next to its sources](docs/image.png)
- 
-*Screenshot from an earlier version of the app. The current settings panel looks slightly different.*
- 
+  
 ---
  
 ## 📊 **Data Exploration**
