@@ -28,19 +28,25 @@
 ### 1. Installation
 Clone the repository
 ```
-git clone https://github.com/Break-Through-Tech/KPMG-1A-ai-research-intelligence-agent-for-business-insight-translation.git KPMG-AI-Agent
+git clone https://github.com/caitlynahrikim/Break-Through-Tech-KPMG-1A.git KPMG-AI-Agent
 ```
 ### 2. Install dependencies
 Create and activate virtual environment to store dependencies (activate command may differ with python version)  
-You will have to reactive the virtual environment whenever you want to run the project
+You will have to reactivate the virtual environment whenever you want to run the project
 ```
 python -m venv ./.venv
+
+# Mac or Linux
+source ./.venv/bin/activate
+
+# Windows (Git Bash)
 source ./.venv/Scripts/activate
 ```
 Install project dependencies
 ```
 pip install -r requirements.txt
 ```
+
 ### 3. Download the research papers
 The papers belong to their authors, so they are not included in this repo. Download these five PDFs and save them in a folder named `data` in the root of the project. Keep the arXiv ID at the start of each file name (e.g. `2608.20316v1.pdf`).
 
@@ -52,11 +58,13 @@ The papers belong to their authors, so they are not included in this repo. Downl
 
 ### 4. Setting up environment variables
 Create a file named `.env`, add a Google API key in the file as `GOOGLE_API_KEY=<your api key>`
+
 ### 5. Running the web app
 The project has been designed to run locally on a uvicorn server using streamlit, run the following command in terminal from root dir of project.
 ```
 streamlit run notebooks/app.py
 ```
+
 ### 6. Running evaluation pipeline (Optional)
 Run these commands from the root directory of the project. Results are saved in the `eval/` folder.
  
@@ -221,6 +229,7 @@ Our benchmark has 18 questions: 15 about the five papers (3 per paper) and 3 unr
  
 - **The web app was not scored separately.** These results come from our evaluation pipeline, which uses `qwen2.5:3b`. The web app uses Gemini and splits and cites text slightly differently, so its results may differ.
 - **The faithfulness score is a rough signal.** The same small model wrote and graded the summaries.
+- **We don't have human ratings yet.** Accuracy, clarity, and business usefulness still need to be scored by people.
  
 ---
  
