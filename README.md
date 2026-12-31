@@ -20,7 +20,7 @@
 - Developed a Retrieval Augmented Generation (RAG) tool using Langchain and Streamlit to synthesize buisness insights from AI research papers
 - Achieved 100% Evidence@k and 0.93 MRR (Mean Reciprocal Rank), demonstrating accuracy and reliability of the model for KPMG users
 - Summarized paper insights with citations to allow for human-in-loop review and accountability
-- Generated actionable buisness plans to inform buisness decisions at KPMG
+- Generated actionable business plans to inform buisness decisions at KPMG
 - Made chain components fully intechangeable to allow for easy scaling or adaptation as specific business needs vary
 
 ---
@@ -147,19 +147,15 @@ Future iterations of our RAG prototype can be developed in the following areas t
 
 ## 📝 **License**
 
-Specify how your project can be used by others. Choose an appropriate license and link it here (e.g., MIT, Apache 2.0). Make sure your Challenge Advisor approves of the selected license type. 
+The original code and documentation in this repository are licensed under the [MIT License](LICENSE).
 
-**Example:**
-This project is licensed under the MIT License.
-
----
-
-## 📄 **References** (Optional but encouraged)
-
-Cite relevant papers, articles, or resources that supported your project.
+The license does not cover third-party materials:
+- The arXiv papers in `data/` belong to their authors and keep their original licenses.
+- The project materials in `resources/`, `Challenge-Project-Overview.md`, and `Getting-Started-for-Fellows.md` belong to their respective owners.
+- KPMG and Break Through Tech names and logos may not be used without permission.
 
 ---
 
-## 🙏 **Acknowledgements** (Optional but encouraged)
+## 🙏 **Acknowledgements**
 
-Thank your Challenge Advisor, host company representatives, TA, and others who supported your project.
+Thank you to our challenge advisor, Christopher Jambor, and studio coach, Alexandra Ladyzhensky, throughout this project! We are truly grateful to have been given this opportunity!
