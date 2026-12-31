@@ -15,11 +15,11 @@
  
 ## 🎯 **Project Highlights**
  
-- Developed a Retrieval Augmented Generation (RAG) tool using Langchain and Streamlit to synthesize buisness insights from AI research papers
-- Achieved 100% Evidence@k and 0.93 MRR (Mean Reciprocal Rank), demonstrating accuracy and reliability of the model for KPMG users
+- Developed a Retrieval Augmented Generation (RAG) tool using Langchain and Streamlit to synthesize business insights from AI research papers
+- Found the right evidence in the top 5 results for all 15 benchmark questions, with a 0.90 MRR (Mean Reciprocal Rank)
 - Summarized paper insights with citations to allow for human-in-loop review and accountability
-- Generated actionable business plans to inform buisness decisions at KPMG
-- Made chain components fully intechangeable to allow for easy scaling or adaptation as specific business needs vary
+- Generated actionable business plans to inform business decisions at KPMG
+- Made chain components fully interchangeable to allow for easy scaling or adaptation as specific business needs vary
  
 ---
  
@@ -214,8 +214,6 @@ Our benchmark has 18 questions: 15 about the five papers (3 per paper) and 3 unr
  
 - **The web app was not scored separately.** These results come from our evaluation pipeline, which uses `qwen2.5:3b`. The web app uses Gemini and splits and cites text slightly differently, so its results may differ.
 - **The faithfulness score is a rough signal.** The same small model wrote and graded the summaries.
-- **We don't have human ratings yet.** Our spreadsheet has columns for accuracy, clarity, and business usefulness, but they still need to be filled in.
-- **We did not test for fairness.** Future testing should check whether answers are equally good across topics and types of users.
  
 ---
  
