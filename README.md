@@ -41,14 +41,23 @@ Install project dependencies
 ```
 pip install -r requirements.txt
 ```
-### 3. Setting up environment variables
+### 3. Download the research papers
+The papers belong to their authors, so they are not included in this repo. Download these five PDFs and save them in a folder named `data` in the root of the project. Keep the arXiv ID at the start of each file name (e.g. `2608.20316v1.pdf`).
+
+- [Pandora's AI Model Routing Box](https://arxiv.org/pdf/2608.20316v1)
+- [AI4AI-Bench](https://arxiv.org/pdf/2608.20318v1)
+- [Inducing Task Models from Computer-Use Traces](https://arxiv.org/pdf/2608.20319v1)
+- [An Agentic Approach for Active Data Collection](https://arxiv.org/pdf/2608.20320v1)
+- [G-CARL](https://arxiv.org/pdf/2608.20331v1)
+
+### 4. Setting up environment variables
 Create a file named `.env`, add a Google API key in the file as `GOOGLE_API_KEY=<your api key>`
-### 4. Running the web app
+### 5. Running the web app
 The project has been designed to run locally on a uvicorn server using streamlit, run the following command in terminal from root dir of project.
 ```
 streamlit run notebooks/app.py
 ```
-### 5. Running evaluation pipeline (Optional)
+### 6. Running evaluation pipeline (Optional)
 Run these commands from the root directory of the project. Results are saved in the `eval/` folder.
  
 **Retrieval** (fast, no LLM needed):
@@ -233,7 +242,7 @@ Future iterations of our RAG prototype can be developed in the following areas t
 The original code and documentation in this repository are licensed under the [MIT License](LICENSE).
  
 The license does not cover third-party materials:
-- The arXiv papers in `data/` belong to their authors and keep their original licenses.
+- The arXiv papers used in this project are not included in this repo. They belong to their authors and keep their original licenses.
 - The project materials in `resources/`, `Challenge-Project-Overview.md`, and `Getting-Started-for-Fellows.md` belong to their respective owners.
 - KPMG and Break Through Tech names and logos may not be used without permission.
  
