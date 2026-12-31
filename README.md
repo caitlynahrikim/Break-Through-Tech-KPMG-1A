@@ -4,13 +4,11 @@
 
 ### 👥 **Team Members**
 
-**Example:**
-
 | Name             | GitHub Handle   | Contribution                                                                 |
 |------------------|-----------------|------------------------------------------------------------------------------|
-| Sidney Wai       | @sidesbutgithub | Backend, Data Preparation, Pipeline Engineering overall project coordination |
-| Caitlyn Kim      | @caitlynahrikim | Data Exploration, Dataset Documentation, Chunking                             |
-| Arjun Haldiya    | @ArjunHaldiya   | Exploratory data analysis (EDA), Prompt engineering                          |
+| Sidney Wai       | @sidesbutgithub | Backend, Data Preparation, Pipeline Engineering                              |
+| Caitlyn Kim      | @caitlynahrikim | Exploratory Data Analysis (EDA), Dataset Documentation, Prompt Engineering   |
+| Arjun Haldiya    | @ArjunHaldiya   | Model Development, Prompt Engineering                                        |
 | Chris Baffour    | @ChrisBaffour   | Frontend, Ideation                                                           |
 
 ---
@@ -55,8 +53,6 @@ streamlit run notebooks/app.py
 ---
 
 ## 🏗️ **Project Overview**
-
-**Describe:**
 
 - How this project is connected to the Break Through Tech AI Program
 - Your AI Studio host company and the project objective and scope
@@ -103,7 +99,7 @@ streamlit run notebooks/app.py
 - **Text only:** Equations, tables, and figures are flattened to plain text.
 - **Preprints:** arXiv papers are not necessarily peer reviewed, so findings should be framed as early research.
  
-*Reproduce with `python notebooks/data_ingestion.py`. Full details are in [`docs/evaluation_findings.md`](docs/evaluation_findings.md).*
+*Reproduce with `notebooks/data_ingestion.py`. Full details are in [`docs/evaluation_findings.md`](docs/evaluation_findings.md).*
 
 ---
 
