@@ -48,7 +48,7 @@ Create a file named `.env`, add a Google API key in the file as `GOOGLE_API_KEY=
 ### 4. Running the web app
 The project has been designed to run locally on a uvicorn server using streamlit, run the following command in terminal from root dir of project.
 ```
-streamlit run app.py
+streamlit run notebooks/app.py
 ```
 ### 5. Running evaluation pipeline (Optional)
 
